@@ -15,6 +15,7 @@ const scoreMultiplierMax = 5;
 let autoCollector = false;
 let autoCollectorLevel = 0;
 const autoCollectorMax = 5;
+const blackHoleMax = 10;
 
 // ---------------------- BLACK HOLE ----------------------
 const blackHole = {
@@ -86,8 +87,8 @@ function spawnShape() {
     }
 }
 
-// ⭐ Slower spawn interval (4 seconds)
-setInterval(spawnShape, 4000);
+// ⭐ Slower spawn interval (3 seconds)
+setInterval(spawnShape, 3000);
 
 // ---------------------- DRAW SHAPES ----------------------
 function drawShape(s) {
@@ -219,12 +220,12 @@ gameLoop();
 // ---------------------- UPGRADES ----------------------
 const upgrades = {
     biggerHole: { 
-        cost: 10, 
-        apply: () => blackHole.radius += 20 
+        cost: 15, 
+        apply: () => blackHole.radius += 15 
     },
 
     doublePoints: { 
-        cost: 20, 
+        cost: 40, 
         apply: () => {
             if (scoreMultiplierLevel < scoreMultiplierMax) {
                 scoreMultiplierLevel++;
@@ -234,7 +235,7 @@ const upgrades = {
     },
 
     autoCollector: { 
-        cost: 30, 
+        cost: 50, 
         apply: () => {
             if (autoCollectorLevel < autoCollectorMax) {
                 autoCollectorLevel++;
