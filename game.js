@@ -28,9 +28,9 @@ let draggingShape = null;
 
 // ---------------------- SHAPE TYPES WITH RARITY ----------------------
 const SHAPE_TYPES = [
-    { type: "square", points: 1, chance: 0.50 },
-    { type: "circle", points: 2, chance: 0.30 },
-    { type: "triangle", points: 4, chance: 0.15 },
+    { type: "square", points: 1, chance: 0.60 },
+    { type: "circle", points: 3, chance: 0.20 },
+    { type: "triangle", points: 5, chance: 0.15 },
     { type: "diamond", points: 10, chance: 0.05 }
 ];
 
@@ -47,11 +47,11 @@ function rollShapeType() {
 
 // ---------------------- MUTATIONS ----------------------
 const MUTATIONS = [
-    { name: "none", chance: 0.85, bonus: 0, colorEffect: null },
-    { name: "spark", chance: 0.10, bonus: 1, colorEffect: "white" },
-    { name: "flare", chance: 0.04, bonus: 3, colorEffect: "yellow" },
-    { name: "nova", chance: 0.01, bonus: 10, colorEffect: "cyan" },
-    { name: "supernova", chance: 0.002, bonus: 25, colorEffect: "magenta" }
+    { name: "none", chance: 0.50, bonus: 0, colorEffect: null },
+    { name: "spark", chance: 0.25, bonus: 1, colorEffect: "white" },
+    { name: "flare", chance: 0.20, bonus: 5, colorEffect: "yellow" },
+    { name: "nova", chance: 0.03, bonus: 25, colorEffect: "cyan" },
+    { name: "supernova", chance: 0.02, bonus: 50, colorEffect: "magenta" }
 ];
 
 function rollMutation() {
